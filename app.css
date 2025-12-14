@@ -1,0 +1,53 @@
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont;
+  background: #f2f4f7;
+}
+
+header {
+  background: linear-gradient(135deg, #1976d2, #42a5f5);
+  color: white;
+  padding: 16px;
+}
+
+h2, h3 {
+  margin: 8px 0;
+}
+
+.swiper {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+}
+
+.slide {
+  min-width: 100%;
+  scroll-snap-align: start;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+.card {
+  background: white;
+  border-radius: 14px;
+  padding: 16px;
+  margin-bottom: 16px;
+}
+
+img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+a {
+  color: #1976d2;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.footer {
+  text-align: center;
+  color: #666;
+  font-size: 12px;
+  padding: 12px;
+}
